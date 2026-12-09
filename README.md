@@ -52,10 +52,5 @@ Values not provided in the experiment manual are marked accordingly.
 ## Output to be attached
 A labelled schematic of the electrochemical etching arrangement and a comparison of instructor-provided micrographs or data. If no measured data are provided, submit a clearly identified conceptual flowchart and qualitative discussion instead.
 <img width="1080" height="708" alt="WhatsApp Image 2026-12-09 at 6 28 19 PM" src="https://github.com/user-attachments/assets/372ba468-4305-4f36-ae05-964107c96fa0" />
-
-
-
-
-
 ## Result
 The principle of electrochemical silicon etching and the possible influence of electrolyte concentration on etch rate, pore formation and surface morphology were studied. Comparative observations were recorded from the data or images supplied.
