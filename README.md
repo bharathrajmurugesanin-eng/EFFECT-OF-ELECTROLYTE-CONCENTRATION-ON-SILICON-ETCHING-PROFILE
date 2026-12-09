@@ -35,11 +35,24 @@ The original manual lists HF-based electrolyte solutions, a DC power supply and 
 6.	Complete the observation table and answer the review questions.
 
 ## Observation table
+**Note:** The following table represents a conceptual comparison.
+Values not provided in the experiment manual are marked accordingly.
 
-<img width="837" height="312" alt="image" src="https://github.com/user-attachments/assets/cb98d491-3d23-4d2a-a897-c85ec51f2c15" />
-
+| Parameter | Condition 1 | Condition 2 | Condition 3 |
+|---|---|---|---|
+| Electrolyte identity / composition | HF-based electrolyte | HF-based electrolyte | HF-based electrolyte |
+| Electrolyte concentration (with units) | Low | Medium | High |
+| Current density (mA/cm²) | Not specified | Not specified | Not specified |
+| Etching time (min) | Not specified | Not specified | Not specified |
+| Temperature (°C), if available | Room temperature (assumed) | Room temperature (assumed) | Room temperature (assumed) |
+| Etch depth / etch rate (with units) | Relatively low (predicted) | Moderate (predicted) | System-dependent |
+| Pore diameter / range (with units) | Not measured | Not measured | Not measured |
+| Surface morphology | Comparatively smooth | Porous and fairly uniform | May be rough and non-uniform |
+| Image / data reference | Not available | Not available | Not available |
 ## Output to be attached
 A labelled schematic of the electrochemical etching arrangement and a comparison of instructor-provided micrographs or data. If no measured data are provided, submit a clearly identified conceptual flowchart and qualitative discussion instead.
+<img width="1021" height="252" alt="image" src="https://github.com/user-attachments/assets/84c88501-7f25-4e56-8b7e-73bd68b5187c" />
+
 
 ## Result
 The principle of electrochemical silicon etching and the possible influence of electrolyte concentration on etch rate, pore formation and surface morphology were studied. Comparative observations were recorded from the data or images supplied.
