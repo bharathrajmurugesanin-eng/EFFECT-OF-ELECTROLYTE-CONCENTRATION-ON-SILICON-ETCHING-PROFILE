@@ -51,7 +51,10 @@ Values not provided in the experiment manual are marked accordingly.
 | Image / data reference | Not available | Not available | Not available |
 ## Output to be attached
 A labelled schematic of the electrochemical etching arrangement and a comparison of instructor-provided micrographs or data. If no measured data are provided, submit a clearly identified conceptual flowchart and qualitative discussion instead.
-<img width="1021" height="252" alt="image" src="https://github.com/user-attachments/assets/84c88501-7f25-4e56-8b7e-73bd68b5187c" />
+<img width="1080" height="708" alt="WhatsApp Image 2026-12-09 at 6 28 19 PM" src="https://github.com/user-attachments/assets/372ba468-4305-4f36-ae05-964107c96fa0" />
+
+
+
 
 
 ## Result
